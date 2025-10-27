@@ -1,0 +1,28 @@
+1. Jelaskan latar belakang adanya bagging dan cara kerja bagging!
+     Bagging itu dibuat untuk mengatasi masalah model yang sering overfitting, 
+     jadi ketika ketemu data baru hasilnya jelek. Cara kerjanya : data training diacak-acak
+     lalu diambil beberapa bagian (bootstrap sample), lalu kita bikin banyak model 
+     dari potongan data itu. Nanti hasil prediksi dari semua model digabungin, kalau buat 
+     regresi dipake rata-ratanya, kalau klasifikasi dipake voting. 
+     Intinya agar hasil prediksi menjadi lebih stabil dan akurat.
+
+2. Jelaskan perbedaan cara kerja algoritma Random Forest dengan algoritma boosting 
+yang Anda pilih!
+     Random Forest bekerja dengan membangun banyak decision tree secara bersamaan/paralel.
+     Setiap pohon dibuat dari data acak dan juga memilih fitur secara acak di tiap 
+     percabangan. Hasil akhirnya digabungkan dengan klasifikasi atau regresi. 
+     Tujuannya supaya model tidak terlalu dipengaruhi satu data tertentu dan lebih
+     tahan terhadap overfitting.
+
+     Boosting, misalnya Gradient Boosting, bekerja secara berurutan. 
+     Setiap model baru dibuat untuk memperbaiki kesalahan dari model sebelumnya. 
+     Data yang salah diprediksi diberi bobot lebih besar supaya diperhatikan lebih serius. 
+     Model akhir merupakan gabungan dari semua model kecil yang sudah dilatih. 
+     Boosting lebih fokus untuk mengurangi bias dan meningkatkan akurasi.
+
+3. Jelaskan apa yang dimaksud dengan Cross Validation!
+     Cross Validation adalah teknik evaluasi model dengan membagi data menjadi beberapa 
+     subset/fold. Model dilatih pada beberapa fold dan diuji pada fold yang tersisa secara
+     bergantian. Hasil evaluasi dari setiap fold kemudian dirata-ratakan untuk mendapatkan 
+     estimasi performa model yang lebih stabil dan tidak bias terhadap pembagian data 
+     tertentu.
